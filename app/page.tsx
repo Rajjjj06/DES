@@ -48,11 +48,11 @@ export default function DynamoElemechLanding() {
                 </div>
               </div>
 
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold text-balance drop-shadow-2xl text-white px-2">More Power to You.</h1>
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold text-balance text-white px-2" style={{textShadow: '2px 2px 0px #000, -2px -2px 0px #000, 2px -2px 0px #000, -2px 2px 0px #000, 0px 2px 0px #000, 0px -2px 0px #000, 2px 0px 0px #000, -2px 0px 0px #000'}}>More Power to You.</h1>
 
               <div className="flex flex-col items-center space-y-2 w-full">
                 <div className="w-full h-0.5 bg-white"></div>
-                <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold drop-shadow-xl text-white">DYNAMO ELEMECH SYSTEM</div>
+                <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-white" style={{textShadow: '2px 2px 0px #000, -2px -2px 0px #000, 2px -2px 0px #000, -2px 2px 0px #000, 0px 2px 0px #000, 0px -2px 0px #000, 2px 0px 0px #000, -2px 0px 0px #000'}}>DYNAMO ELEMECH SYSTEM</div>
                 <div className="w-full h-0.5 bg-white"></div>
               </div>
 
